@@ -1,0 +1,26 @@
+# Python Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Virtuelle Umgebung
+venv/
+env/
+*.env
+
+# Outputs / große Dateien (optional, falls du sie nicht hochladen willst)
+outputs/
+
+# OS-Dateien
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Optional: Editor-spezifisch
+.vscode/
