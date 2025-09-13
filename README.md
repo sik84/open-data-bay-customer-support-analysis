@@ -37,6 +37,7 @@ Der Datensatz enthielt keine direkte Metrik für „echte“ Response Times. Sta
 
 ## Struktur
 
+```bash
 ├── notebooks/                # Jupyter Notebooks
 │   └── analysis.ipynb
 ├── scripts/                  # Python-Skripte (Daten-Download etc.)
@@ -46,5 +47,5 @@ Der Datensatz enthielt keine direkte Metrik für „echte“ Response Times. Sta
 │   └── regression_summary.txt
 ├── requirements.txt          # Abhängigkeiten
 └── README.md                 # Projektdokumentation
-
+```
 
