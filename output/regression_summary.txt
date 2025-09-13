@@ -1,0 +1,27 @@
+                                 OLS Regression Results                                 
+========================================================================================
+Dep. Variable:     Customer Satisfaction Rating   R-squared:                       0.000
+Model:                                      OLS   Adj. R-squared:                 -0.000
+Method:                           Least Squares   F-statistic:                   0.06008
+Date:                          Sat, 13 Sep 2025   Prob (F-statistic):              0.806
+Time:                                  18:03:40   Log-Likelihood:                -4874.0
+No. Observations:                          2769   AIC:                             9752.
+Df Residuals:                              2767   BIC:                             9764.
+Df Model:                                     1                                         
+Covariance Type:                      nonrobust                                         
+===========================================================================================
+                              coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------------
+const                       3.0030      0.054     55.127      0.000       2.896       3.110
+First Response Time Min -1.579e-05   6.44e-05     -0.245      0.806      -0.000       0.000
+==============================================================================
+Omnibus:                     5767.878   Durbin-Watson:                   1.960
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              189.176
+Skew:                           0.008   Prob(JB):                     8.34e-42
+Kurtosis:                       1.720   Cond. No.                     1.72e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.72e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
